@@ -5,7 +5,7 @@
 #include <iostream>
 #include <vector>
 
-const size_t MEM_BLOCK = 500 * 1024 * 1024;
+const size_t MEM_BLOCK = 50 * 1024 * 1024;
 const char* STOP_FILE = "/tmp/oom_test_stop";
 
 void allocate_mem() {
